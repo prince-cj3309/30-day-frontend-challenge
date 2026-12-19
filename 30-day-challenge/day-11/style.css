@@ -1,0 +1,35 @@
+h1 {
+    color: purple;
+}
+
+h1 {
+  color: aqua;
+}
+
+.heading {
+    color: green;
+}
+
+#title {
+    color: purple ;
+}
+
+body {
+    color: darkblue;
+    font-family: Arial, sans-serif;
+    border: 2px solid black;
+} 
+
+div.box {
+    color: brown;
+}
+
+/* 
+Specificity Scores
+1. h1 = 0,0,0,1
+2. .heading = 0,0,1,0
+3. #title = 0,1,0,0
+4. body = 0,0,0,1
+5. div.box = 0,0,1,1
+*/ 
+ 
