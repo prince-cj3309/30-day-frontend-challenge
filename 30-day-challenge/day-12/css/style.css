@@ -7,6 +7,16 @@
     max-width: 100%;
     border-radius: 50%;
 }
+html, body {
+    width: 100%;
+    margin: 0;
+}
+textarea {
+    width: 100%;
+    max-width:100%;
+    box-sizing:borde-box;
+    resize: vertical;
+}
 
 section, article {
     width: auto;
