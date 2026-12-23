@@ -7,16 +7,7 @@
     max-width: 100%;
     border-radius: 50%;
 }
-textarea {
-    width:100%;
-    max-width: 100%;
-    box-sizing: border-box;
-    resize: vertical;
-}
-html, body {
-    width: 100%;
-    margin: 0;
-}
+
 section, article {
     width: auto;
     margin:30px 5%;
@@ -25,8 +16,6 @@ section, article {
     border-radius: 14px;
     background-color: #c5d0e3;
 }
-
-
 
 .card {
     width: 90%;
@@ -137,11 +126,6 @@ figure {
     margin: 20px auto;
 }
 
-.hero nav a {
-    color: var(--light-color);
-    
-}
-
 #mm {
     margin: 12px;
 }
@@ -159,16 +143,21 @@ nav {
     flex-direction: row;
     justify-content: center;
     align-items: center;
-    gap: 30px;
     position: sticky;
     top: 0;
     z-index: 1000;
     padding:20px;
-    background-color: rgba(11, 42, 107, 0.8);
+    background-color: rgba(11, 42, 107, 0.7);
+}
+
+nav ul {
+   display: flex;
+   gap: 30px;
+   list-style: none;
 }
 
 nav a {
-   color: white;
+    color: var(--white-color);
 }
 
 .button {
@@ -185,6 +174,51 @@ nav a {
 
 }
 
+.logo img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    border-radius: 50%;
+} 
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.services {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.service-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    background-color: #f4f7fb;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
+
+.service-card h3 {
+    color: #0b2a6b;
+}
+
+.service-card p {
+    line-height: 1.7;
+}
+
+.service-icon {
+    width:60px;
+    height: 60px;
+    object-fit: contain;
+}
 @media screen  and (max-width: 600px){
     section, article {
         padding: 20px;

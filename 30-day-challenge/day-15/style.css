@@ -1,0 +1,65 @@
+.container {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+    min-height: 300px;
+    flex-direction: column;
+}
+
+.box {
+    padding: 30px;
+    color: white;
+}
+
+.box1 {
+    background-color: red;
+}
+
+.box2 {
+  background-color: blue;
+}
+
+.box3 {
+  background-color: green;
+}
+
+.box4 {
+  background-color: orange;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: aqua;
+}
+
+.navbar ul {
+    display: flex;
+    gap: 30px;
+    list-style: none;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.service-card {
+    flex: 1 1 250px;
+    padding:25px;
+    background-color: #f4f7;
+    border-radius: 10px;
+    min-height: 200px;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 60vh;
+    background-color: #0b2a6b;
+    margin: 20px;
+}
