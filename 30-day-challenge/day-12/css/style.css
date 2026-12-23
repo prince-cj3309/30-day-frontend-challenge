@@ -14,7 +14,7 @@ html, body {
 textarea {
     width: 100%;
     max-width:100%;
-    box-sizing:borde-box;
+    box-sizing:border-box;
     resize: vertical;
 }
 
